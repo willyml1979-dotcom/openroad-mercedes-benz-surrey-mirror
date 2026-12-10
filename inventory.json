@@ -1,7 +1,7 @@
 {
   "dealership": "Openroad Mercedes Benz Surrey",
-  "generated_at": "2026-11-18T21:30:24",
-  "vehicle_count": 110,
+  "generated_at": "2026-12-10T14:22:56",
+  "vehicle_count": 112,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -334,27 +334,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Honda CR-V 2023 for salein Surrey",
-      "vin": "2HKRS6H91PH203936",
+      "name": "Honda 2023 for salein Surrey",
+      "vin": "5FNRL6H82PB502340",
       "url": "https://willyml1979-dotcom.github.io/openroad-mercedes-benz-surrey-mirror/new/5c983f0cb162.html",
       "condition": "new",
-      "price": 37216.0,
+      "price": 38262.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Volkswagen ID.4 2023 for salein Surrey",
-      "vin": "1V29NPE81PC057931",
-      "url": "https://willyml1979-dotcom.github.io/openroad-mercedes-benz-surrey-mirror/new/949efe91747a.html",
+      "name": "Hyundai 2023 for salein Surrey",
+      "vin": "KMHLM4AG9PU598513",
+      "url": "https://willyml1979-dotcom.github.io/openroad-mercedes-benz-surrey-mirror/new/0c54b02705a7.html",
       "condition": "new",
-      "price": 35666.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Ford Mustang Mach-E 2024 for salein Surrey",
-      "vin": "3FMTK1R43RMA00759",
-      "url": "https://willyml1979-dotcom.github.io/openroad-mercedes-benz-surrey-mirror/new/83c267e15858.html",
-      "condition": "new",
-      "price": 35956.0,
+      "price": 17990.0,
       "price_currency": "CAD"
     },
     {
@@ -362,15 +354,7 @@
       "vin": "WBX63GM02S5347312",
       "url": "https://willyml1979-dotcom.github.io/openroad-mercedes-benz-surrey-mirror/new/72804248e1fd.html",
       "condition": "new",
-      "price": 35156.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Ford F-150 2025 for salein Surrey",
-      "vin": "1FTFW3L8XSKE49222",
-      "url": "https://willyml1979-dotcom.github.io/openroad-mercedes-benz-surrey-mirror/new/91386e233baa.html",
-      "condition": "new",
-      "price": 43356.0,
+      "price": 32960.0,
       "price_currency": "CAD"
     },
     {
@@ -378,7 +362,7 @@
       "vin": "KM8KNDA83SU005979",
       "url": "https://willyml1979-dotcom.github.io/openroad-mercedes-benz-surrey-mirror/new/9fc4277234bf.html",
       "condition": "new",
-      "price": 62776.0,
+      "price": 58371.0,
       "price_currency": "CAD"
     },
     {
@@ -1051,6 +1035,50 @@
       "model": "CLA",
       "condition": "new",
       "price": 54100.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mercedes-Benz CLA 250+ Electric RWDin Surrey",
+      "vin": "W1KNJ4GB4VJ050764",
+      "url": "https://willyml1979-dotcom.github.io/openroad-mercedes-benz-surrey-mirror/new/e81831850ee5.html",
+      "year": 2027,
+      "make": "Mercedes-Benz",
+      "model": "CLA",
+      "condition": "new",
+      "price": 65000.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mercedes-Benz CLA 250+ Electric RWDin Surrey",
+      "vin": "W1KFJ1DB5VJ091329",
+      "url": "https://willyml1979-dotcom.github.io/openroad-mercedes-benz-surrey-mirror/new/abc705ef85cf.html",
+      "year": 2027,
+      "make": "Mercedes-Benz",
+      "model": "CLA",
+      "condition": "new",
+      "price": 53900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mercedes-Benz CLA 250+ Electric RWDin Surrey",
+      "vin": "W1KFJ1DB7VJ091719",
+      "url": "https://willyml1979-dotcom.github.io/openroad-mercedes-benz-surrey-mirror/new/46ee734e9e4e.html",
+      "year": 2027,
+      "make": "Mercedes-Benz",
+      "model": "CLA",
+      "condition": "new",
+      "price": 53900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Mercedes-Benz CLA 250+ Electric RWDin Surrey",
+      "vin": "W1KFJ1DB9VJ092001",
+      "url": "https://willyml1979-dotcom.github.io/openroad-mercedes-benz-surrey-mirror/new/a5f1fe012224.html",
+      "year": 2027,
+      "make": "Mercedes-Benz",
+      "model": "CLA",
+      "condition": "new",
+      "price": 50800.0,
       "price_currency": "CAD"
     }
   ]
